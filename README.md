@@ -1,17 +1,17 @@
 <h1 align="center">Hi there 👋, I'm Velan</h1>
 
 <p align="center">
-  🎓 BCA 3rd Year Student | 💻 Aspiring Full Stack Web Developer | 🚀 Tech Enthusiast
+  🎓 BCA Graduate | 💻 Aspiring Full Stack Web Developer | 🚀 Tech Enthusiast
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 👨‍🎓 Student at **Nrupathunga University**, Bangalore  
-- 🌱 Currently learning: **JavaScript in FreeCodeCamp**, **Python for Cybersecurity Professionals in Cybrary** and so on.
-- 🛠️ Building mini projects with **HTML**, **CSS**, **JavaScript**, **Firebase**. 
-- 💬 Ask me about: Python, HTML, CSS, JS, C, C#, JAVA, DBMS, UI/UX Design, Canva, Figma.
+- 👨‍🎓 Graduate at **Nrupathunga University**, Bangalore  
+- 🌱 Currently learning: **ReactJS**, **Docker**, **CI/CD** and so on.
+- 🛠️ Building mini projects with **ReactJS**, **Tailwind CSS**, **Python/Flask**, **Firebase**, **Supabase**. 
+- 💬 Ask me about: ReactJS, JavaScript, Python, HTML, CSS, JS, C, C#, JAVA, DBMS, UI/UX Design, Canva, Figma.
 - 📫 Reach me at: [velangabhay001@gmail.com ](mailto:velangabhay001@gmail.com)
 
 ---
@@ -45,7 +45,7 @@
 
 ## 📌 Featured Projects
 
-- 🎮 **Expense Tracker using JAVA swing**
+- 🎮 **NextStep: AI Assisted Career Path Recommendation and Skill Gap Analysis using Job Trend Data**
 - 📊 **Data Visualizer in Python using Tkinter + Matplotlib (on process)**
 - 🎙️ **Responsive Portfolio + Dashboard**
 - 🌐 **Mini Resume Builder with basic HTML tag (contenteditable)**
