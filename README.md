@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Velan</h1>
 
 <p align="center">
-  🎓 BCA Graduate | 💻 Aspiring Full Stack Web Developer | 🚀 Tech Enthusiast
+  🎓 BCA Graduate | 💻 Frontend Web Developer | 🚀 Tech Enthusiast
 </p>
 
 ---
@@ -9,8 +9,8 @@
 ## 🧑‍💻 About Me
 
 - 👨‍🎓 Graduate at **Nrupathunga University**, Bangalore  
-- 🌱 Currently learning: **ReactJS**, **Docker**, **CI/CD** and so on.
-- 🛠️ Building mini projects with **ReactJS**, **Tailwind CSS**, **Python/Flask**, **Firebase**, **Supabase**. 
+- 🌱 Currently learning: **ReactJS**
+- 🛠️ Currently building: [Paisalyze](https://paisalyze-alpha.vercel.app/) - a Frontend Expense Tracker
 - 💬 Ask me about: ReactJS, JavaScript, Python, HTML, CSS, JS, C, C#, JAVA, DBMS, UI/UX Design, Canva, Figma.
 - 📫 Reach me at: [velangabhay001@gmail.com ](mailto:velangabhay001@gmail.com)
 
@@ -19,14 +19,14 @@
 ## 🚀 Languages and Tools
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="react"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
   <img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" width="40" height="40" alt="GitHub"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="40" height="40" alt="Firebase"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" width="40" height="40" alt="VS Code"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" width="40" height="40" alt="Netlify"/>
 </p>
 
 ---
@@ -46,9 +46,8 @@
 ## 📌 Featured Projects
 
 - 🎮 **NextStep: AI Assisted Career Path Recommendation and Skill Gap Analysis using Job Trend Data**
-- 📊 **Data Visualizer in Python using Tkinter + Matplotlib (on process)**
-- 🎙️ **Responsive Portfolio + Dashboard**
-- 🌐 **Mini Resume Builder with basic HTML tag (contenteditable)**
+- 📊 **Paisalyze: Expense Tracker, Visualizer and Budgeting Web App**
+- 🎙️ **Atmosphere Action: Multi-location Weather Report App**
 
 ---
 
@@ -60,5 +59,3 @@
 </p>
 
 ---
-
-> 🔥 _“Code is like humor. When you have to explain it, it’s bad.” – Cory House_
