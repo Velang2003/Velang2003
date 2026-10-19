@@ -1,6 +1,6 @@
-<h1 align="center">Hi, I'm Velan G 👋</h1>
+<h1 align="center">Hi, I'm Velan G</h1>
 
-<h3 align="center">Frontend Developer | React · JavaScript | BCA '26 (CGPA 9.53)</h3>
+<h3 align="center">Frontend developer who builds React apps that actually work</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=520&lines=I+build+and+deploy+React+apps+from+scratch;I+turn+messy+data+into+clear+dashboards;Open+to+SDE-1+roles+in+Bengaluru" alt="Typing intro" />
@@ -14,19 +14,19 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I learn by building things that work. I write clean React apps, fix real bugs, and document every project (SRS and README).
+I'm a BCA graduate from Nrupathunga University, Bengaluru (CGPA 9.53/10). I learn best by building, so most of what I know came from making real projects, hitting real bugs, and fixing them.
 
-- 🎓 BCA graduate, Nrupathunga University, Bengaluru (CGPA 9.53/10)
-- 💼 Looking for **SDE-1 / Frontend roles** in Bengaluru
-- 🚀 Built and deployed 2 full React apps to production
-- 📝 I write technical documentation for every project
-- 📫 Reach me: [velangabhay001@gmail.com](mailto:velangabhay001@gmail.com)
+Every project I build ships with proper documentation, an SRS and a README, because code is easier to trust when someone can understand it.
+
+I'm looking for an SDE-1 or frontend role in Bengaluru where I can work on real product features and grow with an engineering team.
+
+You can reach me at [velangabhay001@gmail.com](mailto:velangabhay001@gmail.com).
 
 ---
 
-## 🛠️ Tech Stack
+## What I Work With
 
 <p>
   <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
@@ -44,36 +44,41 @@ I learn by building things that work. I write clean React apps, fix real bugs, a
 
 ---
 
-## 📌 Featured Projects
+## Projects I'm Proud Of
 
-### 📊 [Paisalyze](https://paisalyze-alpha.vercel.app/): Expense Analytics Dashboard
-Turns raw CSV bank data into filters, interactive charts and a sortable transaction table.
+### [Paisalyze](https://paisalyze-alpha.vercel.app/): Expense Analytics Dashboard
 
-- Handles **10,000+ transactions** with accurate totals
-- Fixed a decimal-precision bug by calculating in paise (whole numbers) and converting to rupees only for display
-- Uses `useContext` + `useReducer` for one clear source of data, no prop drilling
-- Saves data in `localStorage`, so it survives a page reload
+Bank statements are usually a messy CSV that nobody wants to read. Paisalyze turns that file into filters, interactive charts and a sortable transaction table, so you can see where your money goes in seconds.
 
-**Built with:** React 19 · React Router · Recharts · PapaParse · Vite · CSS
-🔗 [Live Demo](https://paisalyze-alpha.vercel.app/) · 💻 [Code](https://github.com/Velang2003/Paisalyze.git)
+What I learned while building it:
+- It handles **10,000+ transactions** smoothly.
+- Adding decimal amounts in JavaScript gave me wrong totals. I fixed it by doing all the maths in paise (whole numbers) and converting to rupees only when showing the result.
+- I moved from plain `useState` to `useContext` and `useReducer`, so the data lives in one place and I no longer pass props through many layers.
+- Data is saved with `localStorage`, so users don't have to upload their CSV again after a refresh.
 
----
+**Built with:** React 19, React Router, Recharts, PapaParse, Vite, CSS
 
-### 🌦️ Atmosphere Action: Multi-City Weather Dashboard
-A responsive weather app with global city search and saved locations.
-
-- Custom data-fetching hook that cancels old requests, so rapid searches never show wrong results
-- Saved locations persist with `localStorage`, no backend needed
-- Multi-page navigation: dashboard, saved locations, about, 404 page
-- Each city card refreshes automatically every 15 minutes
-
-**Built with:** React 19 · Vite · React Router · Recharts · Open-Meteo API
-🔗 [Live Demo](https://atmosphere-action.vercel.app/) · 💻 [Code](https://github.com/Velang2003/Atmosphere-Action.git)
+[Live Demo](https://paisalyze-alpha.vercel.app/) | [Source Code](https://github.com/Velang2003/Paisalyze.git)
 
 ---
 
+### [Atmosphere Action](https://atmosphere-action.vercel.app/): Multi-City Weather Dashboard
 
-## 📊 GitHub Stats
+A weather app where you can search any city in the world, save your favourites, and check them all on one screen.
+
+What I learned while building it:
+- Fast typing in the search box caused old results to appear after new ones. I wrote a custom data-fetching hook that cancels outdated requests to fix this.
+- Saved cities stay after a refresh using `localStorage`, with no backend needed.
+- The app has a dashboard, saved locations, an about page and a 404 page, all designed mobile-first.
+- Each city card refreshes itself every 15 minutes.
+
+**Built with:** React 19, Vite, React Router, Recharts, Open-Meteo API
+
+[Live Demo](https://atmosphere-action.vercel.app/) | [Source Code](https://github.com/Velang2003/Atmosphere-Action.git)
+
+---
+
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Velang2003&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
@@ -82,15 +87,15 @@ A responsive weather app with global city search and saved locations.
 
 ---
 
-## 🎯 What I'm Working On Next
+## What I'm Working On Next
 
-- 🔧 Improving Paisalyze: budget allocation and faster lists for very large files
-- 📚 Learning more full-stack skills to build complete products
-- 💼 Applying for SDE-1 and Frontend roles in Bengaluru
+- Adding budget planning to Paisalyze and making it faster with very large files.
+- Learning more full-stack skills so I can build complete products, not just the frontend.
+- Applying for SDE-1 and frontend roles in Bengaluru.
 
 ---
 
 <p align="center">
-  <b>Open to opportunities. Let's build something useful together.</b><br/>
+  <b>If you're hiring or want to build something useful together, I'd love to hear from you.</b><br/>
   <a href="mailto:velangabhay001@gmail.com">velangabhay001@gmail.com</a>
 </p>
