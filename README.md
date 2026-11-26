@@ -16,7 +16,7 @@
 
 ## About Me
 
-I'm a BCA graduate from Nrupathunga University, Bengaluru (CGPA 9.53/10). I learn best by building, so most of what I know came from making real projects, hitting real bugs, and fixing them.
+I'm pursuing MCA at RV Institute of Technology and Management. I learn best by building, so most of what I know came from making real projects, hitting real bugs, and fixing them.
 
 Every project I build ships with proper documentation, an SRS and a README, because code is easier to trust when someone can understand it.
 
